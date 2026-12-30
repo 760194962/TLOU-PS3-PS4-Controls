@@ -50,7 +50,22 @@ version, although the unpacked contents are the same.
 - [ ] Fast swim (expected: R2)
 - [ ] Zoom when viewing documents (expected: L2 / R2)
 - [ ] Horse gallop (expected: L1)
-- [ ] Left Behind
+- [ ] Left Behind (as DLC)
+
+### Other regions
+
+RPCS3's patch list files these v1.11 releases under the same executable hash, so they
+**may** work, but `patch1.psarc` itself has not been compared:
+
+| Type | Title ID | Status |
+|---|---|---|
+| Digital | NPHA80243 | tested on a real PS3 |
+| Digital | NPEA00435, NPUA80960, NPJA00096 | untested |
+| Disc | BCES01584, BCES01585, BCUS98174, BCAS20270 | untested |
+| Disc | BCJS37010 | untested; its update is a different size, so differences are most likely here |
+
+Trying is low risk: if the bindings differ, the script stops without writing anything. Keep
+your backup. Versions other than 1.11 and the standalone *Left Behind* are not supported.
 
 The controls diagram in the options menu is not edited and may show the old layout.
 Reports are welcome: please give your title ID, the scene, and which button responded.
