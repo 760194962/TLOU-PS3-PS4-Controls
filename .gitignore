@@ -1,0 +1,4 @@
+*.psarc
+*.tmp
+__pycache__/
+out/
